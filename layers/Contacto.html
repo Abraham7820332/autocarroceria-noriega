@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contacto - Autocarroceria Noriega</title>
+    <link rel="stylesheet" href="../Styles/base.css" />
+    <link rel="stylesheet" href="../Styles/contacto.css" />
+  </head>
+  <body>
+    <header class="header">
+      <nav class="navbar">
+        <a href="index.html" class="logo">Autocarroceria Noriega</a>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Abrir menú"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="nav-menu">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="Servicios.html">Servicios</a></li>
+          <li><a href="Nosotros.html">Nosotros</a></li>
+          <li><a href="Contacto.html" class="active">Contacto</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <h1>Contáctanos</h1>
+        <p>Estamos para ayudarte. Escríbenos o visítanos.</p>
+      </section>
+
+      <section class="section contact-layout">
+        <div class="contact-info">
+          <h2>Información</h2>
+          <p>📍 Autocarrocería Noriega, Genaro Moreno R. 24, Zona Industrial, Guaymas, Sonora.</p>
+          <p>📞 (622) 123-4567</p>
+          <p>✉️ contacto@noriega.com</p>
+          <p>🕐 Lun–Vie: 8am – 6pm | Sáb: 9am – 2pm</p>
+
+          <a
+            href="https://wa.me/526622960046?text=Hola%2C%20quiero%20más%20información"
+            target="_blank"
+            class="btn"
+          >
+            💬 Escríbenos por WhatsApp
+          </a>
+        </div>
+
+        <form
+          class="contact-form"
+          action="https://formsubmit.co/toto10d@hotmail.com"
+          method="POST"
+        >
+          <input
+            type="hidden"
+            name="_subject"
+            value="Nuevo mensaje - Autocarroceria Noriega"
+          />
+          <input type="hidden" name="_captcha" value="false" />
+
+          <label for="nombre">Nombre</label>
+          <input
+            type="text"
+            id="nombre"
+            name="nombre"
+            placeholder="Tu nombre"
+            required
+          />
+
+          <label for="email">Correo</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="tu@email.com"
+            required
+          />
+
+          <label for="telefono">Teléfono</label>
+          <input
+            type="tel"
+            id="telefono"
+            name="telefono"
+            placeholder="(622) 000-0000"
+          />
+
+          <label for="mensaje">Mensaje</label>
+          <textarea
+            id="mensaje"
+            name="mensaje"
+            rows="4"
+            placeholder="¿En qué podemos ayudarte?"
+            required
+          ></textarea>
+
+          <button type="submit" class="btn btn-full">Enviar mensaje</button>
+        </form>
+      </section>
+      <section class="section map-section">
+        <h2>Visítanos</h2>
+        <div class="map-container">
+          <div class="map-container">
+            <iframe
+              src="https://www.google.com/maps?q=Autocarroceria+Noriega,29.1460231,-111.0083141&output=embed"
+              class="map-iframe"
+              style="border: 0"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+        </div>
+        <p class="map-direccion">Autocarrocería Noriega, Genaro Moreno R. 24, Zona Industrial, Guaymas, Sonora.</p>
+      </section>
+    </main>
+    <footer class="footer">
+      <p>&copy; 2026 Autocarroceria Noriega. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="../Js/menu.js"></script>
+  </body>
+</html>

@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inicio - Autocarroceria Noriega</title>
+  <link rel="stylesheet" href="../Styles/base.css">
+  <link rel="stylesheet" href="../Styles/index.css">
+</head>
+<body>
+
+  <header class="header">
+    <nav class="navbar">
+      <a href="index.html" class="logo">Autocarroceria Noriega</a>
+      <button class="menu-toggle" type="button"
+        aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-menu">
+        <li><a href="index.html" class="active">Inicio</a></li>
+        <li><a href="Servicios.html">Servicios</a></li>
+        <li><a href="Nosotros.html">Nosotros</a></li>
+        <li><a href="Contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <span class="hero-tag">Autocarroceria Noriega</span>
+        <h1>Expertos en carrocería<br>y pintura automotriz</h1>
+        <p>Reparamos tu vehículo con precisión, calidad y el cuidado que merece.</p>
+        <div class="hero-btns">
+          <a href="Servicios.html" class="btn">Ver servicios</a>
+          <a href="Contacto.html" class="btn btn-outline">Contáctanos</a>
+        </div>
+      </div>
+
+      <!-- CARRUSEL -->
+      <div class="carrusel">
+        <div class="carrusel-track" id="carrusel-track">
+          <div class="carrusel-slide">
+            <img src="../img/ejemplojordi3.jpg" alt="Reparación de carrocería">
+          </div>
+          <div class="carrusel-slide">
+            <img src="../img/ejemplojordi.jpg" alt="Pintura automotriz">
+          </div>
+          <div class="carrusel-slide">
+            <img src="../img/ejemplojordi2.jpg" alt="Enderezado de carrocería">
+          </div>
+          <div class="carrusel-slide">
+            <img src="../img/ejemplojordi.jpg" alt="Reparación de vehículo">
+          </div>
+          <div class="carrusel-slide">
+            <img src="../img/ejemplojordi3.jpg" alt="Resultado final">
+          </div>
+        </div>
+
+        <button class="carrusel-btn carrusel-prev" id="carrusel-prev" aria-label="Anterior">&#8249;</button>
+        <button class="carrusel-btn carrusel-next" id="carrusel-next" aria-label="Siguiente">&#8250;</button>
+
+        <div class="carrusel-dots" id="carrusel-dots">
+          <button class="dot active" data-index="0" aria-label="Foto 1"></button>
+          <button class="dot" data-index="1" aria-label="Foto 2"></button>
+          <button class="dot" data-index="2" aria-label="Foto 3"></button>
+          <button class="dot" data-index="3" aria-label="Foto 4"></button>
+          <button class="dot" data-index="4" aria-label="Foto 5"></button>
+        </div>
+      </div>
+
+      <!-- Estadísticas pegadas al fondo del hero -->
+      <div class="hero-stats">
+        <div class="stat-item">
+          <strong>20+</strong>
+          <span>Años de experiencia</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <strong>500+</strong>
+          <span>Vehículos reparados</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <strong>100%</strong>
+          <span>Garantía en trabajos</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <strong>Todas</strong>
+          <span>Las aseguradoras</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- FRANJA 3 BLOQUES (como la referencia) -->
+    <section class="franja-bloques">
+      <div class="bloque">
+        <h3>Servicios de carrocería</h3>
+        <p>Reparación de golpes, abolladuras y daños estructurales con técnicas de precisión.</p>
+      </div>
+      <div class="bloque-divider"></div>
+      <div class="bloque">
+        <h3>Pintura automotriz</h3>
+        <p>Acabados perfectos con colores exactos al original de tu vehículo.</p>
+      </div>
+      <div class="bloque-divider"></div>
+      <div class="bloque">
+        <h3>Reparación de averías</h3>
+        <p>Confía en nosotros para la reparación rápida y eficiente de cualquier avería.</p>
+      </div>
+    </section>
+
+    <!-- SERVICIOS DESTACADOS -->
+    <section class="section servicios-destacados">
+      <div class="section-header">
+        <h2>Nuestros servicios</h2>
+        <p>Todo lo que tu vehículo necesita en un solo lugar</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="card-icon">🔧</div>
+          <h3>Enderezado</h3>
+          <p>Reparación de golpes y abolladuras con técnicas de precisión.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">🎨</div>
+          <h3>Pintura</h3>
+          <p>Pintura automotriz con acabado perfecto y colores exactos.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">🚗</div>
+          <h3>Carrocería</h3>
+          <p>Sustitución y reparación de piezas de carrocería dañadas.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">🛡️</div>
+          <h3>Seguros</h3>
+          <p>Trabajamos con todas las aseguradoras. Sin complicaciones.</p>
+        </article>
+      </div>
+      <div class="section-cta">
+        <a href="Servicios.html" class="btn">Ver todos los servicios</a>
+      </div>
+    </section>
+
+    <!-- POR QUÉ ELEGIRNOS -->
+    <section class="porque-section">
+      <div class="porque-inner">
+        <div class="section-header light">
+          <h2>¿Por qué elegirnos?</h2>
+          <p>Más de dos décadas de confianza y resultados que hablan solos</p>
+        </div>
+        <div class="porque-grid">
+          <div class="porque-item">
+            <div class="porque-icon">📍</div>
+            <h3>Siempre disponibles</h3>
+            <p>Estamos comprometidos a estar disponibles cuando más nos necesitas.</p>
+          </div>
+          <div class="porque-item">
+            <div class="porque-icon">💲</div>
+            <h3>Precios competitivos</h3>
+            <p>Servicios de alta calidad a precios que se adaptan a tu presupuesto.</p>
+          </div>
+          <div class="porque-item">
+            <div class="porque-icon">⭐</div>
+            <h3>Equipo profesional</h3>
+            <p>Técnicos certificados que garantizan el mejor resultado en cada trabajo.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BARRA DE CONTACTO -->
+    <section class="contact-bar">
+      <div class="contact-bar-inner">
+        <div class="contact-item">
+          <span class="contact-label">📞 Llámanos</span>
+          <strong>(622) 123-4567</strong>
+        </div>
+        <div class="contact-divider"></div>
+        <div class="contact-item">
+          <span class="contact-label">✉️ Escríbenos</span>
+          <strong>contacto@noriega.com</strong>
+        </div>
+        <div class="contact-divider"></div>
+        <div class="contact-item">
+          <span class="contact-label">🕐 Horario</span>
+          <strong>Lun–Vie 8am–6pm &nbsp;|&nbsp; Sáb 9am–2pm</strong>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Autocarroceria Noriega. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="../Js/menu.js"></script>
+  <script src="../Js/carrusel.js"></script>
+</body>
+</html>

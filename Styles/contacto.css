@@ -1,0 +1,105 @@
+/* ===========================
+CONTACTO.CSS
+=========================== */
+
+.contact-layout {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 4rem;
+  align-items: start;
+}
+
+.contact-info .btn {
+  margin-top: 1rem;
+  display: inline-block;
+}
+
+.contact-info h2 {
+  font-size: 1.6rem;
+  margin-bottom: 1.5rem;
+  color: var(--color-primary);
+}
+
+.contact-info p {
+  color: var(--color-gray);
+  margin-bottom: 0.85rem;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+/* ── FORMULARIO ── */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.contact-form label {
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--color-primary);
+  margin-top: 0.75rem;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 0.75rem 1rem;
+  border: 1.5px solid #dde;
+  border-radius: var(--radius);
+  font-size: 1rem;
+  font-family: inherit;
+  color: var(--color-primary);
+  background: var(--color-light);
+  transition: border-color 0.2s;
+  resize: vertical;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border-color: var(--color-accent);
+  background: #fff;
+}
+
+.contact-form .btn {
+  margin-top: 1rem;
+}
+
+@media (max-width: 768px) {
+  .contact-layout {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}
+/* ── MAPA ── */
+.map-section {
+  text-align: center;
+}
+
+.map-section h2 {
+  font-size: 1.6rem;
+  margin-bottom: 1.5rem;
+  color: var(--color-primary);
+}
+
+.map-container {
+  border-radius: var(--radius);
+  overflow: hidden;       /* esconde lo que sobre */
+  position: relative;
+  height: 500px;           /* alto visible que quieres mantener */
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.map-iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 450px;           /* más alto que el contenedor: entre más grande, más se ve "arriba" */
+}
+
+.map-direccion {
+  margin-top: 1rem;
+  font-size: 1rem;
+  color: var(--color-gray);
+}
